@@ -1,0 +1,133 @@
+/* =====================================================================
+   SPORTS ZONE — Responsive Overrides & Mobile Polish
+   ===================================================================== */
+
+@media (max-width: 1199.98px) {
+  .sz-navbar .nav-link {
+    padding: 0.48rem 0.55rem !important;
+    font-size: 0.84rem;
+  }
+  .sz-nav-search {
+    min-width: 165px;
+    max-width: 210px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --header-offset: 82px;
+  }
+  .sz-navbar .navbar-collapse {
+    background: #141E28;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    margin-top: 0.75rem;
+  }
+  .sz-navbar .nav-link.active::after {
+    display: none;
+  }
+  .sz-nav-search {
+    max-width: 100%;
+    margin: 0.85rem 0;
+  }
+  .sz-hero {
+    min-height: 68vh;
+    max-height: none;
+  }
+  .sz-hero-bg {
+    object-position: 65% center;
+    opacity: 0.52;
+  }
+  .sz-hero::after {
+    background: linear-gradient(180deg, rgba(16, 24, 32, 0.78) 0%, rgba(16, 24, 32, 0.92) 100%);
+  }
+  .sz-filter-card,
+  .sz-summary-card,
+  .sz-toc-card {
+    position: static;
+  }
+  .sz-promo-content {
+    padding: 2.2rem 1.75rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .sz-announcement {
+    font-size: 0.71rem;
+  }
+  .sz-announcement .sz-ann-right {
+    display: none;
+  }
+  .sz-announcement .sz-ann-inner {
+    justify-content: center;
+    text-align: center;
+  }
+  .sz-section {
+    padding: 3.1rem 0;
+  }
+  .sz-hero-content {
+    padding: 3.2rem 0;
+  }
+  .sz-hero h1 {
+    font-size: clamp(2.6rem, 11vw, 3.8rem);
+  }
+  .sz-hero-desc {
+    font-size: 0.98rem;
+  }
+  .sz-hero-stats {
+    gap: 1.25rem;
+    margin-top: 1.85rem;
+  }
+  .sz-newsletter {
+    padding: 2.2rem 1.35rem;
+  }
+  .sz-cart-thumb {
+    width: 74px;
+    height: 74px;
+  }
+  .sz-product-actions {
+    grid-template-columns: 1fr;
+  }
+  .sz-btn-view {
+    width: 100%;
+  }
+  .sz-toast-stack {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+  .sz-back-top {
+    left: auto;
+    right: 16px;
+    bottom: 78px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .sz-brand-name {
+    font-size: 1.42rem;
+  }
+  .sz-brand-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .sz-icon-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+  .sz-thumb {
+    width: 62px;
+    height: 62px;
+  }
+  .sz-cat-label {
+    font-size: 1.22rem;
+  }
+  .sz-price {
+    font-size: 1.42rem;
+  }
+}

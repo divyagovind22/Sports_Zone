@@ -3,436 +3,460 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SPORTS ZONE | Your Game. Your Gear. Your Victory.</title>
-  <meta name="description" content="Shop premium sports equipment at Sports Zone. Discover match-grade footballs, cricket bats, basketballs, badminton & tennis rackets, gym dumbbells, running shoes, and cycling gear.">
+  <title>SPORTS ZONE | Play Hard. Train Smart. Live Strong.</title>
+  <meta name="description" content="Shop cricket bats, footballs, basketballs, badminton rackets, gym equipment, running shoes, sportswear, sports bags, and protective gear at SPORTS ZONE.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.sportszone-demo.example/index.html">
+  <!-- Google Search Console Verification (replace token before launch) -->
+  <!-- <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_TOKEN"> -->
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SPORTS ZONE">
+  <meta property="og:title" content="SPORTS ZONE — Gear Up. Game On.">
+  <meta property="og:description" content="Play Hard. Train Smart. Live Strong. Premium athletic equipment, running footwear, and home gym essentials.">
+  <meta property="og:image" content="assets/images/banners/hero-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SPORTS ZONE | Play Hard. Train Smart. Live Strong.">
+  <meta name="twitter:description" content="Discover cricket, football, badminton, gym equipment, and running shoes built for everyday athletes.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-  <link href="css/style.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+
+  <!-- Organization Structured Data (Replace placeholder URL/contact before commercial launch) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportingGoodsStore",
+    "name": "SPORTS ZONE",
+    "slogan": "PLAY HARD. TRAIN SMART. LIVE STRONG.",
+    "url": "https://www.sportszone-demo.example/",
+    "logo": "https://www.sportszone-demo.example/assets/images/logo.svg",
+    "description": "Frontend sports retail storefront showcasing athletic equipment, footwear, sportswear, and training guides.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "42 Stadium Ring Road, Indiranagar",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "KA",
+      "postalCode": "560038",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91-80-4000-2026"
+  }
+  </script>
+
+  <!-- Google Analytics 4 (Replace G-XXXXXXXXXX with your live Measurement ID) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
 </head>
 <body>
+  <a href="#mainContent" class="sr-only-focusable btn-sz-lime position-fixed top-0 start-0 m-2 z-3">Skip to main content</a>
 
-  <!-- Top Announcement Bar -->
-  <div class="sz-topbar py-2 d-none d-md-block">
-    <div class="container d-flex justify-content-between align-items-center">
-      <span><i class="fa-solid fa-bolt text-neon-green me-2"></i>YOUR GAME. YOUR GEAR. YOUR VICTORY.</span>
-      <span><i class="fa-solid fa-truck-fast text-neon-green me-2"></i>Free Delivery on Orders Above ₹999</span>
+  <!-- Header & Navigation -->
+  <header class="sz-header">
+    <div class="sz-announcement">
+      <div class="container sz-ann-inner">
+        <span><i class="fa-solid fa-bolt me-1"></i> PLAY HARD. TRAIN SMART. LIVE STRONG. &nbsp;|&nbsp; Use Demo Code <strong>PLAY10</strong> for 10% Off</span>
+        <span class="sz-ann-right"><i class="fa-solid fa-truck-fast me-1"></i> Free Shipping Above ₹999 &nbsp;&middot;&nbsp; <a href="shop.html?filter=offers">Shop Offers</a></span>
+      </div>
     </div>
-  </div>
-
-  <!-- Sticky Navigation Bar -->
-  <header class="fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-dark sz-navbar" id="mainNavbar">
+    <nav class="navbar navbar-expand-lg navbar-dark sz-navbar" aria-label="Main navigation">
       <div class="container">
         <a class="sz-brand" href="index.html">
-          <img src="images/logo.png" alt="Sports Zone Logo">
-          <span class="sz-brand-text">
+          <img src="assets/images/logo.svg" alt="SPORTS ZONE logo" class="sz-brand-icon" width="42" height="42">
+          <span class="sz-brand-wordmark">
             <span class="sz-brand-name">SPORTS <span>ZONE</span></span>
-            <span class="sz-brand-tagline">Your Game. Your Gear. Your Victory.</span>
+            <span class="sz-brand-tag">Play Hard. Train Smart.</span>
           </span>
         </a>
-
-        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse " id="navbarContent">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-            <li class="nav-item"><a class="nav-link active" data-page="index.html" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" data-page="shop.html" href="shop.html">Shop</a></li>
-            <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
-            <li class="nav-item"><a class="nav-link" data-page="about.html" href="about.html">About Us</a></li>
-            <li class="nav-item"><a class="nav-link" data-page="contact.html" href="contact.html">Contact</a></li>
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="wishlist.html" class="sz-icon-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="sz-badge-count" data-wishlist-count>0</span></a>
+          <a href="cart.html" class="sz-icon-btn" aria-label="Shopping cart"><i class="fa-solid fa-bag-shopping"></i><span class="sz-badge-count" data-cart-count>0</span></a>
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-controls="mainNavCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="mainNavCollapse">
+          <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           </ul>
-
-          <div class="sz-nav-actions">
-            <button type="button" class="sz-icon-btn" data-bs-toggle="collapse" data-bs-target="#navSearchCollapse" aria-label="Toggle search" title="Search products">
-              <i class="fa-solid fa-magnifying-glass"></i>
-            </button>
-            <a href="wishlist.html" class="sz-icon-btn" aria-label="Wishlist" title="Wishlist">
-              <i class="fa-regular fa-heart"></i>
-              <span class="sz-count-badge wishlist-count-badge">0</span>
-            </a>
-            <a href="cart.html" class="sz-icon-btn" aria-label="Shopping Cart" title="Shopping Cart">
-              <i class="fa-solid fa-cart-shopping"></i>
-              <span class="sz-count-badge cart-count-badge">0</span>
-            </a>
-            <button type="button" id="navAuthBtn" class="btn btn-sz-primary btn-sm ms-1">
-              <i class="fa-regular fa-user me-1"></i> Login / Register
-            </button>
+          <form class="sz-nav-search me-lg-3" role="search">
+            <input type="search" placeholder="Search bats, shoes, gym..." aria-label="Search products">
+            <button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </form>
+          <div class="sz-nav-icons">
+            <a href="login.html" class="sz-icon-btn" id="demoUserNavLabel" aria-label="Login or Register" title="Account (Demo)"><i class="fa-regular fa-user"></i></a>
+            <a href="wishlist.html" class="sz-icon-btn d-none d-lg-inline-flex" aria-label="Wishlist" title="Wishlist"><i class="fa-regular fa-heart"></i><span class="sz-badge-count" data-wishlist-count>0</span></a>
+            <a href="cart.html" class="sz-icon-btn d-none d-lg-inline-flex" aria-label="Shopping cart" title="Shopping Cart"><i class="fa-solid fa-bag-shopping"></i><span class="sz-badge-count" data-cart-count>0</span></a>
           </div>
         </div>
       </div>
     </nav>
-
-    <!-- Expandable Search Bar -->
-    <div class="collapse sz-search-collapse" id="navSearchCollapse">
-      <div class="container py-3">
-        <form id="navSearchForm" class="d-flex gap-2">
-          <input type="search" id="navSearchInput" class="form-control rounded-pill px-4" placeholder="Search football, cricket bat, dumbbells, running shoes..." aria-label="Search sports products">
-          <button type="submit" class="btn btn-sz-primary px-4">Search</button>
-        </form>
-      </div>
-    </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="sz-hero" style="background-image: url('images/hero.jpg');">
-      <div class="sz-hero-glow"></div>
+  <main id="mainContent">
+    <!-- Hero Banner -->
+    <section class="sz-hero" aria-label="Featured Athletic Campaign">
+      <img src="assets/images/banners/hero-banner.jpg" alt="Sprinter launching off starting blocks under dramatic stadium lighting" class="sz-hero-bg" fetchpriority="high">
       <div class="container">
-        <div class="row">
-          <div class="col-lg-8 sz-hero-content">
-            <div class="sz-hero-pill">
-              <i class="fa-solid fa-trophy"></i> Pro-Grade Sports Store
+        <div class="sz-hero-content">
+          <div class="sz-hero-pill"><i class="fa-solid fa-fire"></i> New 2026 Athletic Collection</div>
+          <h1>GEAR UP.<br><span>GAME ON.</span></h1>
+          <p class="sz-hero-desc">Performance-tested cricket bats, match footballs, carbon badminton rackets, responsive running shoes, and rugged home gym equipment built for athletes who train every single day.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="shop.html" class="btn-sz-lime">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="categories.html" class="btn-sz-outline-light">Explore Categories</a>
+          </div>
+          <div class="sz-hero-stats">
+            <div class="sz-hero-stat">
+              <strong>10+</strong>
+              <span>Sports Categories</span>
             </div>
-            <h1 class="sz-hero-title">
-              GEAR UP. PLAY HARD. <span class="highlight">WIN BIG.</span>
-            </h1>
-            <p class="sz-hero-subtitle">
-              Discover premium sports equipment and everything you need to take your game to the next level.
-            </p>
-            <div class="d-flex flex-wrap gap-3">
-              <a href="shop.html" class="btn btn-sz-primary btn-lg">
-                SHOP NOW <i class="fa-solid fa-arrow-right ms-2"></i>
-              </a>
-              <a href="#categories" class="btn btn-sz-outline btn-lg">
-                EXPLORE CATEGORIES
-              </a>
+            <div class="sz-hero-stat">
+              <strong>20+</strong>
+              <span>Featured Gear Picks</span>
             </div>
-            <div class="sz-hero-stats">
-              <div class="sz-hero-stat">
-                <strong>50,000+</strong>
-                <span>Athletes Equipped</span>
-              </div>
-              <div class="sz-hero-stat">
-                <strong>8+ Sports</strong>
-                <span>Pro Categories</span>
-              </div>
-              <div class="sz-hero-stat">
-                <strong>4.9 / 5</strong>
-                <span>Customer Rating</span>
-              </div>
+            <div class="sz-hero-stat">
+              <strong>4.7/5</strong>
+              <span>Sample Athlete Rating</span>
+            </div>
+            <div class="sz-hero-stat">
+              <strong>₹999+</strong>
+              <span>Free Shipping Tier</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="sz-features" aria-label="Store Benefits">
-      <div class="container">
-        <div class="row g-3">
-          <div class="col-sm-6 col-lg-3">
-            <div class="sz-feature-card">
-              <div class="sz-feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
-              <div>
-                <h3>Free Shipping</h3>
-                <p>Free delivery on orders above ₹999.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3">
-            <div class="sz-feature-card">
-              <div class="sz-feature-icon"><i class="fa-solid fa-award"></i></div>
-              <div>
-                <h3>Premium Quality</h3>
-                <p>High-quality sports equipment.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3">
-            <div class="sz-feature-card">
-              <div class="sz-feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
-              <div>
-                <h3>Easy Returns</h3>
-                <p>Hassle-free 7-day return policy.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3">
-            <div class="sz-feature-card">
-              <div class="sz-feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
-              <div>
-                <h3>Secure Payment</h3>
-                <p>Safe and secure checkout.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+    <!-- Ticker Strip -->
+    <div class="sz-ticker" aria-hidden="true">
+      <div class="sz-ticker-track">
+        <span class="sz-ticker-item"><i class="fa-solid fa-bolt"></i> Cricket</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-futbol"></i> Football</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-basketball"></i> Basketball</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-dumbbell"></i> Gym Equipment</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-shoe-prints"></i> Running Shoes</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-shield-halved"></i> Protective Gear</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-bag-shopping"></i> Sports Bags</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-shirt"></i> Sportswear</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-bolt"></i> Cricket</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-futbol"></i> Football</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-basketball"></i> Basketball</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-dumbbell"></i> Gym Equipment</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-shoe-prints"></i> Running Shoes</span>
+        <span class="sz-ticker-item"><i class="fa-solid fa-shield-halved"></i> Protective Gear</span>
       </div>
-    </section>
+    </div>
 
-    <!-- Sports Categories Section -->
-    <section class="py-5 my-3" id="categories">
+    <!-- Sports Categories -->
+    <section class="sz-section bg-light-grey">
       <div class="container">
-        <div class="sz-section-header text-center mx-auto">
-          <span class="sz-section-eyebrow"><i class="fa-solid fa-layer-group"></i> Disciplines</span>
-          <h2 class="sz-section-title">SHOP BY SPORTS</h2>
-          <p class="sz-section-subtitle mx-auto">Find the perfect equipment for your favourite game. Click any sport to filter matching gear below.</p>
-        </div>
-
-        <div class="row g-3 g-md-4" id="categoriesGrid">
-          <!-- Populated dynamically by js/script.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Products & Search/Filter Section -->
-    <section class="py-5 bg-light-green" id="featured-products">
-      <div class="container">
-        <div class="sz-section-header d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
           <div>
-            <span class="sz-section-eyebrow"><i class="fa-solid fa-fire"></i> Best Sellers</span>
-            <h2 class="sz-section-title">FEATURED PRODUCTS</h2>
-            <p class="sz-section-subtitle mb-0">Explore our best-selling sports equipment.</p>
+            <span class="sz-kicker"><i class="fa-solid fa-layer-group"></i> Shop By Sport</span>
+            <h2 class="sz-section-title mb-0">Explore 10 Sports Categories</h2>
           </div>
-          <a href="shop.html" class="btn btn-sz-dark">
-            View Full Catalog <i class="fa-solid fa-arrow-right ms-2"></i>
-          </a>
+          <a href="categories.html" class="btn-sz-outline-dark">View All Categories <i class="fa-solid fa-arrow-right"></i></a>
         </div>
+        <div class="row g-3" id="homeCategoriesGrid"></div>
+      </div>
+    </section>
 
-        <!-- Product Search and Filter Bar -->
-        <div class="sz-filter-bar reveal">
-          <div class="row g-3 align-items-center">
-            <div class="col-md-4">
-              <div class="input-group">
-                <span class="input-group-text bg-white border-end-0"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                <input type="search" id="homeSearchInput" class="form-control border-start-0" placeholder="Search by product or sport..." aria-label="Search featured products">
-              </div>
-            </div>
-            <div class="col-6 col-md-2">
-              <select id="homeCategoryFilter" class="form-select" aria-label="Filter by category">
-                <option value="all">All Sports</option>
-              </select>
-            </div>
-            <div class="col-6 col-md-2">
-              <select id="homePriceFilter" class="form-select" aria-label="Filter by price range">
-                <option value="all">All Prices</option>
-                <option value="0-1000">Under ₹1,000</option>
-                <option value="1000-1800">₹1,000 – ₹1,800</option>
-                <option value="1800-99999">Above ₹1,800</option>
-              </select>
-            </div>
-            <div class="col-7 col-md-2">
-              <select id="homeSortFilter" class="form-select" aria-label="Sort products">
-                <option value="popularity">Sort: Popularity</option>
-                <option value="price-asc">Price: Low to High</option>
-                <option value="price-desc">Price: High to Low</option>
-              </select>
-            </div>
-            <div class="col-5 col-md-2">
-              <button type="button" id="homeClearFilters" class="btn btn-outline-secondary w-100 rounded-3">
-                <i class="fa-solid fa-xmark me-1"></i> Clear Filters
+    <!-- Trending Products -->
+    <section class="sz-section">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="sz-kicker"><i class="fa-solid fa-fire-flame-curved"></i> Athlete Favorites</span>
+            <h2 class="sz-section-title mb-0">Trending Products</h2>
+            <p class="sz-section-subtitle mb-0">Most-viewed match essentials and daily trainers right now.</p>
+          </div>
+          <a href="shop.html?filter=trending" class="btn-sz-outline-dark">Shop Trending <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="row g-4" id="trendingProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Special Offer Split Banner -->
+    <section class="sz-section-sm">
+      <div class="container">
+        <div class="sz-promo-banner sz-reveal">
+          <img src="assets/images/banners/offer-banner.jpg" alt="Training gym equipment special seasonal sale" loading="lazy">
+          <div class="sz-promo-content">
+            <span class="sz-kicker sz-kicker-dark"><i class="fa-solid fa-tags"></i> Seasonal Training Offer</span>
+            <h2 class="display-4 text-white text-uppercase mb-3">Upgrade Your Kit.<br><span class="text-lime">Save Up To 35%</span></h2>
+            <p class="text-white-50 mb-4">Stack bundle savings with demo checkout coupon codes on cricket gear, running shoes, and strength essentials.</p>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <a href="shop.html?filter=offers" class="btn-sz-lime">Grab Special Offers <i class="fa-solid fa-arrow-right"></i></a>
+              <button type="button" class="sz-coupon-chip" onclick="SZUI.copyCoupon('FIT15')">
+                <i class="fa-regular fa-copy"></i> CODE: FIT15
               </button>
             </div>
           </div>
-          <div id="homeActiveCategoryChip" class="mt-3 empty:d-none"></div>
-        </div>
-
-        <!-- Featured Product Grid -->
-        <div class="row g-4" id="featuredProductsGrid">
-          <!-- Populated dynamically by js/script.js -->
         </div>
       </div>
     </section>
 
-    <!-- Special Offer Banner -->
-    <section class="py-5">
+    <!-- Best Sellers -->
+    <section class="sz-section bg-light-grey">
       <div class="container">
-        <div class="sz-offer-banner reveal" style="background-image: url('images/offer-banner.jpg');">
-          <div class="row align-items-center">
-            <div class="col-lg-8">
-              <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3">LIMITED SEASONAL DROP</span>
-              <h2 class="mb-3">BIG GAME. <span class="text-neon-green">BIGGER SAVINGS!</span></h2>
-              <p class="fs-5 text-white-50 mb-4">Get up to 30% OFF on selected sports equipment.</p>
-              <a href="shop.html?offer=true" class="btn btn-sz-primary btn-lg">
-                SHOP THE OFFER <i class="fa-solid fa-bolt ms-2"></i>
-              </a>
-            </div>
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="sz-kicker"><i class="fa-solid fa-trophy"></i> Proven Performers</span>
+            <h2 class="sz-section-title mb-0">Best Sellers</h2>
           </div>
+          <a href="shop.html?filter=bestsellers" class="btn-sz-outline-dark">View Best Sellers <i class="fa-solid fa-arrow-right"></i></a>
         </div>
+        <div class="row g-4" id="bestSellersGrid"></div>
       </div>
     </section>
 
-    <!-- New Arrivals Section -->
-    <section class="py-5 bg-light-green" id="new-arrivals">
+    <!-- New Arrivals -->
+    <section class="sz-section">
       <div class="container">
-        <div class="sz-section-header text-center mx-auto">
-          <span class="sz-section-eyebrow"><i class="fa-solid fa-sparkles"></i> Just Landed</span>
-          <h2 class="sz-section-title">NEW ARRIVALS</h2>
-          <p class="sz-section-subtitle mx-auto">Freshly engineered training gear and match-day essentials just added to our lineup.</p>
-        </div>
-
-        <div class="row g-4" id="newArrivalsGrid">
-          <!-- Populated dynamically by js/script.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- About Us Section -->
-    <section class="py-5 my-3" id="about-us">
-      <div class="container">
-        <div class="row g-5 align-items-center">
-          <div class="col-lg-6 reveal">
-            <div class="sz-about-img-wrap">
-              <img src="images/about-sports.jpg" alt="Athletes training with Sports Zone equipment" loading="lazy">
-              <div class="sz-about-badge">
-                <strong class="d-block fs-4 text-neon-green">100% Authentic Gear</strong>
-                <span class="small text-white-50">Tested for endurance &amp; match performance</span>
-              </div>
-            </div>
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="sz-kicker"><i class="fa-solid fa-sparkles"></i> Just Dropped</span>
+            <h2 class="sz-section-title mb-0">New Arrivals</h2>
           </div>
-          <div class="col-lg-6 reveal">
-            <span class="sz-section-eyebrow"><i class="fa-solid fa-dumbbell"></i> Who We Are</span>
-            <h2 class="sz-section-title">ABOUT SPORTS ZONE</h2>
-            <p class="text-muted fs-6 mb-4">
-              Sports Zone is your destination for quality sports equipment and accessories. We bring together the best products for athletes, fitness enthusiasts and sports lovers. Our mission is to help everyone play better, train harder and achieve more.
-            </p>
-            <div class="row g-3 mb-4">
-              <div class="col-md-4">
-                <div class="sz-pillar-card">
-                  <h4>Our Mission</h4>
-                  <p class="small text-muted mb-0">Make pro-grade equipment accessible to every athlete at fair value.</p>
-                </div>
-              </div>
-              <div class="col-md-4">
-                <div class="sz-pillar-card">
-                  <h4>Our Vision</h4>
-                  <p class="small text-muted mb-0">Build a healthier, more active community driven by passion for sport.</p>
-                </div>
-              </div>
-              <div class="col-md-4">
-                <div class="sz-pillar-card">
-                  <h4>Quality Promise</h4>
-                  <p class="small text-muted mb-0">Every item passes strict durability, grip, and safety checks.</p>
-                </div>
-              </div>
-            </div>
-            <a href="about.html" class="btn btn-sz-primary">
-              Learn More <i class="fa-solid fa-arrow-right ms-2"></i>
-            </a>
+          <a href="shop.html?filter=new" class="btn-sz-outline-dark">See New Gear <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="row g-4" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Brands -->
+    <section class="sz-section-sm bg-light-grey">
+      <div class="container">
+        <div class="text-center mb-4">
+          <span class="sz-kicker"><i class="fa-solid fa-award"></i> Curated Lineup</span>
+          <h2 class="sz-section-title mb-1">Featured Athletic Brands</h2>
+          <p class="text-muted mb-0">Click any brand below to browse its specialized gear lineup.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg-2"><a href="shop.html?brand=AeroStrike" class="sz-brand-tile d-block">AeroStrike<span>Cricket &amp; Rackets</span></a></div>
+          <div class="col-6 col-md-4 col-lg-2"><a href="shop.html?brand=ApexStride" class="sz-brand-tile d-block">ApexStride<span>Running Shoes</span></a></div>
+          <div class="col-6 col-md-4 col-lg-2"><a href="shop.html?brand=IronCore" class="sz-brand-tile d-block">IronCore<span>Gym &amp; Strength</span></a></div>
+          <div class="col-6 col-md-4 col-lg-2"><a href="shop.html?brand=PulsePitch" class="sz-brand-tile d-block">PulsePitch<span>Football &amp; Court</span></a></div>
+          <div class="col-6 col-md-4 col-lg-2"><a href="shop.html?brand=VoltGear" class="sz-brand-tile d-block">VoltGear<span>Apparel &amp; Bags</span></a></div>
+          <div class="col-6 col-md-4 col-lg-2"><a href="shop.html?brand=ShieldPro" class="sz-brand-tile d-block">ShieldPro<span>Protective Gear</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers Product Grid -->
+    <section class="sz-section">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="sz-kicker"><i class="fa-solid fa-percent"></i> Top Value Picks</span>
+            <h2 class="sz-section-title mb-0">Special Offers</h2>
           </div>
+          <a href="shop.html?filter=offers" class="btn-sz-outline-dark">All Deals <i class="fa-solid fa-arrow-right"></i></a>
         </div>
+        <div class="row g-4" id="specialOffersGrid"></div>
       </div>
     </section>
 
-    <!-- Customer Testimonials Section -->
-    <section class="py-5 bg-light-green">
+    <!-- Why Choose Us -->
+    <section class="sz-section bg-midnight text-white">
       <div class="container">
-        <div class="sz-section-header text-center mx-auto">
-          <span class="sz-section-eyebrow"><i class="fa-solid fa-comments"></i> Athlete Reviews</span>
-          <h2 class="sz-section-title">WHAT OUR CUSTOMERS SAY</h2>
-          <p class="sz-section-subtitle mx-auto">Trusted by weekend players, coaches, and competitive athletes nationwide.</p>
+        <div class="text-center mb-5">
+          <span class="sz-kicker sz-kicker-dark"><i class="fa-solid fa-shield-check"></i> The Sports Zone Edge</span>
+          <h2 class="sz-section-title sz-section-title-light">Why Athletes Choose SPORTS ZONE</h2>
+          <p class="text-white-50 mx-auto" style="max-width:600px">From beginner academy kits to marathon-ready footwear, we combine clear buying guides with transparent product specs.</p>
         </div>
-
-        <div class="row g-4" id="testimonialsGrid">
-          <!-- Populated dynamically by js/script.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Newsletter Section -->
-    <section class="sz-newsletter text-center">
-      <div class="container">
-        <span class="sz-hero-pill mb-3"><i class="fa-regular fa-envelope"></i> VIP Club</span>
-        <h2 class="sz-section-title mb-2">STAY IN THE GAME</h2>
-        <p class="text-white-50 mb-4 mx-auto" style="max-width: 540px;">
-          Subscribe to receive the latest offers, new arrivals and exclusive discounts.
-        </p>
-        <form class="sz-newsletter-form d-flex flex-column flex-sm-row gap-2" novalidate>
-          <input type="email" class="form-control flex-grow-1" placeholder="Enter your email address" aria-label="Email address for newsletter" required>
-          <button type="submit" class="btn btn-sz-primary px-4">Subscribe</button>
-        </form>
-        <div class="newsletter-feedback"></div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="py-5 my-3" id="contact">
-      <div class="container">
-        <div class="sz-section-header text-center mx-auto">
-          <span class="sz-section-eyebrow"><i class="fa-solid fa-headset"></i> Get In Touch</span>
-          <h2 class="sz-section-title">CONTACT SPORTS ZONE</h2>
-          <p class="sz-section-subtitle mx-auto">Questions about sizing, bulk team orders, or delivery? Drop us a message.</p>
-        </div>
-
         <div class="row g-4">
-          <div class="col-lg-5 reveal">
-            <div class="sz-contact-info-box">
-              <h3 class="mb-3">Store Headquarters</h3>
-              <p class="text-white-50 mb-4">Visit our flagship showroom or contact our athlete support desk Monday through Saturday.</p>
+          <div class="col-md-6 col-lg-3 sz-reveal">
+            <div class="sz-feature-card">
+              <div class="sz-feature-icon"><i class="fa-solid fa-medal"></i></div>
+              <h3 class="h4 text-white text-uppercase">Quality-First Specs</h3>
+              <p class="small text-white-50 mb-0">Every listing breaks down weight, material, sizing, and skill fit so you pick the right gear first time.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 sz-reveal">
+            <div class="sz-feature-card">
+              <div class="sz-feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <h3 class="h4 text-white text-uppercase">Fast Dispatch Tier</h3>
+              <p class="small text-white-50 mb-0">Standard free shipping unlocks on orders above ₹999 with straightforward packaging and order updates.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 sz-reveal">
+            <div class="sz-feature-card">
+              <div class="sz-feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+              <h3 class="h4 text-white text-uppercase">Easy 7-Day Returns</h3>
+              <p class="small text-white-50 mb-0">Size didn't match? Clear sizing guides plus hassle-free return terms keep every order stress-free.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 sz-reveal">
+            <div class="sz-feature-card">
+              <div class="sz-feature-icon"><i class="fa-solid fa-book-open"></i></div>
+              <h3 class="h4 text-white text-uppercase">Coach Buying Guides</h3>
+              <p class="small text-white-50 mb-0">Actionable cricket, running, football, and home-gym articles written to answer real player questions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-              <div class="sz-contact-item">
-                <div class="sz-contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
-                <div>
-                  <strong class="d-block">Business Address</strong>
-                  <span class="text-white-50 small">42 Victory Complex, Indiranagar 100ft Road, Bengaluru, Karnataka 560038</span>
-                </div>
+    <!-- Testimonials -->
+    <section class="sz-section bg-light-grey">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="sz-kicker"><i class="fa-solid fa-comments"></i> Community Voices</span>
+          <h2 class="sz-section-title">What Athletes Say</h2>
+          <p class="small text-muted mb-0">Illustrative sample testimonials representing our target customer feedback layout.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 sz-reveal">
+            <article class="sz-testimonial-card">
+              <div class="sz-rating mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="mb-4 flex-grow-1">"The English willow sizing guide saved me from buying an overly heavy bat. Pickup feels balanced through every cover drive."</p>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/banners/customer-1.jpg" alt="Rohan K. cricket player" class="sz-avatar" loading="lazy">
+                <div><strong>Rohan Kulkarni</strong><div class="small text-muted">Club Batter &middot; Pune</div></div>
               </div>
-
-              <div class="sz-contact-item">
-                <div class="sz-contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
-                <div>
-                  <strong class="d-block">Contact Email</strong>
-                  <a href="mailto:support@sportszone.in" class="text-white-50 small text-decoration-none">support@sportszone.in</a>
-                </div>
+            </article>
+          </div>
+          <div class="col-md-4 sz-reveal">
+            <article class="sz-testimonial-card">
+              <div class="sz-rating mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="mb-4 flex-grow-1">"AeroPulse shoes hit the sweet spot between cushion and snap. Logged 120 km already with zero blisters or midsole fatigue."</p>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/banners/customer-2.jpg" alt="Meera I. marathon runner" class="sz-avatar" loading="lazy">
+                <div><strong>Meera Iyer</strong><div class="small text-muted">Half-Marathoner &middot; Bengaluru</div></div>
               </div>
-
-              <div class="sz-contact-item">
-                <div class="sz-contact-item-icon"><i class="fa-solid fa-phone"></i></div>
-                <div>
-                  <strong class="d-block">Phone Number</strong>
-                  <a href="tel:+919876543210" class="text-white-50 small text-decoration-none">+91 98765 43210</a>
-                </div>
+            </article>
+          </div>
+          <div class="col-md-4 sz-reveal">
+            <article class="sz-testimonial-card">
+              <div class="sz-rating mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+              <p class="mb-4 flex-grow-1">"Ordered hex dumbbells plus fabric resistance bands for my apartment workout setup. Solid grip and super clean packaging."</p>
+              <div class="d-flex align-items-center gap-3">
+                <img src="assets/images/banners/customer-3.jpg" alt="Gaurav S. fitness enthusiast" class="sz-avatar" loading="lazy">
+                <div><strong>Gaurav Sharma</strong><div class="small text-muted">Strength Coach &middot; Delhi</div></div>
               </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-              <div class="pt-3 border-top border-secondary border-opacity-25">
-                <span class="d-block small fw-semibold mb-2">Follow Us</span>
-                <div class="d-flex gap-2">
-                  <a href="contact.html" class="sz-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                  <a href="contact.html" class="sz-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                  <a href="contact.html" class="sz-social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-                  <a href="contact.html" class="sz-social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                </div>
+    <!-- Blog Previews -->
+    <section class="sz-section">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="sz-kicker"><i class="fa-solid fa-newspaper"></i> Buying Guides &amp; Tips</span>
+            <h2 class="sz-section-title mb-0">From The Sports Zone Blog</h2>
+          </div>
+          <a href="blog.html" class="btn-sz-outline-dark">Read All 6 Guides <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 sz-reveal">
+            <article class="sz-blog-card">
+              <img src="assets/images/blog/cricket-guide.jpg" alt="Beginner cricket equipment bat and leather ball" loading="lazy">
+              <div class="sz-blog-body">
+                <div class="sz-blog-meta"><span class="sz-blog-cat">Cricket</span><span>6 min read</span></div>
+                <h3 class="h4 text-uppercase mb-2"><a href="blog.html#cricket-beginners">Best Cricket Equipment for Beginners</a></h3>
+                <p class="small text-muted mb-3 flex-grow-1">Compare Kashmir vs. English willow, bat sizing by height, and essential protective pads for new players.</p>
+                <a href="blog.html#cricket-beginners" class="fw-bold small text-uppercase text-midnight">Read Guide <i class="fa-solid fa-arrow-right text-orange ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 sz-reveal">
+            <article class="sz-blog-card">
+              <img src="assets/images/blog/running-shoes-guide.jpg" alt="Runner lacing up cushioned running shoes on track" loading="lazy">
+              <div class="sz-blog-body">
+                <div class="sz-blog-meta"><span class="sz-blog-cat">Running</span><span>7 min read</span></div>
+                <h3 class="h4 text-uppercase mb-2"><a href="blog.html#running-shoes-guide">How to Choose Running Shoes</a></h3>
+                <p class="small text-muted mb-3 flex-grow-1">Understand heel-to-toe drop, cushioning density, arch fit, and road vs. trail outsoles before buying.</p>
+                <a href="blog.html#running-shoes-guide" class="fw-bold small text-uppercase text-midnight">Read Guide <i class="fa-solid fa-arrow-right text-orange ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 sz-reveal">
+            <article class="sz-blog-card">
+              <img src="assets/images/blog/gym-accessories.jpg" alt="Resistance bands foam roller and gym workout accessories" loading="lazy">
+              <div class="sz-blog-body">
+                <div class="sz-blog-meta"><span class="sz-blog-cat">Fitness</span><span>5 min read</span></div>
+                <h3 class="h4 text-uppercase mb-2"><a href="blog.html#top-gym-accessories">Top Gym Accessories That Pay Off</a></h3>
+                <p class="small text-muted mb-3 flex-grow-1">Skip gimmicks—discover the fabric bands, jump ropes, lifting gloves, and rollers that actually elevate results.</p>
+                <a href="blog.html#top-gym-accessories" class="fw-bold small text-uppercase text-midnight">Read Guide <i class="fa-solid fa-arrow-right text-orange ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick AEO FAQ Preview -->
+    <section class="sz-section-sm bg-light-grey">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <span class="sz-kicker"><i class="fa-solid fa-circle-question"></i> Quick Answers</span>
+            <h2 class="sz-section-title">Gear Questions Answered Directly</h2>
+            <p class="text-muted mb-3">Concise, coach-verified tips to help you compare sizes, materials, and starter setups faster.</p>
+            <a href="faq.html" class="btn-sz-dark">Explore Full FAQ <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="col-lg-7">
+            <div class="accordion sz-accordion" id="homeQuickFaq">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#hqf1">Which cricket bat is best for beginners?</button></h3>
+                <div id="hqf1" class="accordion-collapse collapse show" data-bs-parent="#homeQuickFaq"><div class="accordion-body small">A seasoned <strong>Kashmir willow Short Handle (SH)</strong> bat around 1120g–1180g offers the best balance of durability, sweet-spot forgiveness, and affordability while players build timing.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hqf2">How do I choose running shoes?</button></h3>
+                <div id="hqf2" class="accordion-collapse collapse" data-bs-parent="#homeQuickFaq"><div class="accordion-body small">Match the shoe to your primary surface (smooth rubber for roads, deeper lugs for trails), leave a thumb-width space ahead of your longest toe, and pick an 8–10 mm heel drop for comfortable everyday mileage.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hqf3">Which gym equipment is essential for beginners?</button></h3>
+                <div id="hqf3" class="accordion-collapse collapse" data-bs-parent="#homeQuickFaq"><div class="accordion-body small">Start with one pair of rubber hex dumbbells (5–10 kg), a 5-level fabric resistance band set, a speed jump rope, and a dense foam roller to cover strength, cardio, and mobility in a small room.</div></div>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="col-lg-7 reveal">
-            <div class="card border rounded-4 shadow-sm p-4 h-100">
-              <form class="sz-contact-form" novalidate>
-                <div class="row g-3">
-                  <div class="col-md-6">
-                    <label class="form-label fw-semibold" for="homeContactName">Full Name</label>
-                    <input type="text" id="homeContactName" name="fullName" class="form-control" placeholder="Enter your full name" required>
-                  </div>
-                  <div class="col-md-6">
-                    <label class="form-label fw-semibold" for="homeContactEmail">Email Address</label>
-                    <input type="email" id="homeContactEmail" name="email" class="form-control" placeholder="you@example.com" required>
-                  </div>
-                  <div class="col-md-6">
-                    <label class="form-label fw-semibold" for="homeContactPhone">Phone Number</label>
-                    <input type="tel" id="homeContactPhone" name="phone" class="form-control" placeholder="10-digit mobile number" required>
-                  </div>
-                  <div class="col-md-6">
-                    <label class="form-label fw-semibold" for="homeContactSubject">Subject</label>
-                    <input type="text" id="homeContactSubject" name="subject" class="form-control" placeholder="Product inquiry / Order help" required>
-                  </div>
-                  <div class="col-12">
-                    <label class="form-label fw-semibold" for="homeContactMsg">Message</label>
-                    <textarea id="homeContactMsg" name="message" rows="4" class="form-control" placeholder="Write your message here..." required></textarea>
-                  </div>
-                  <div class="col-12">
-                    <div class="contact-feedback mb-2"></div>
-                    <button type="submit" class="btn btn-sz-primary px-4">
-                      Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
-                    </button>
-                  </div>
-                </div>
+    <!-- Newsletter -->
+    <section class="sz-section">
+      <div class="container">
+        <div class="sz-newsletter text-white">
+          <div class="row g-4 align-items-center position-relative">
+            <div class="col-lg-6">
+              <span class="sz-kicker sz-kicker-dark"><i class="fa-solid fa-envelope-open-text"></i> Join The Club</span>
+              <h2 class="sz-section-title sz-section-title-light mb-2">Get Training Drops &amp; Exclusive Codes</h2>
+              <p class="text-white-50 mb-0">Seasonal gear launches, buying guides, and early access demo offers straight to your inbox.</p>
+            </div>
+            <div class="col-lg-6">
+              <form class="d-flex flex-column flex-sm-row gap-2" data-newsletter-form>
+                <input type="email" class="form-control sz-newsletter-input flex-grow-1" placeholder="Enter your email address" aria-label="Email address" required>
+                <button type="submit" class="btn-sz-lime text-nowrap">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
               </form>
+              <p class="small text-white-50 mt-2 mb-0"><i class="fa-solid fa-lock me-1"></i> Demo newsletter form — no external emails are sent.</p>
             </div>
           </div>
         </div>
@@ -444,67 +468,78 @@
   <footer class="sz-footer">
     <div class="container">
       <div class="row g-4">
-        <div class="col-lg-4 col-md-6">
+        <div class="col-lg-4">
           <a class="sz-brand mb-3" href="index.html">
-            <img src="images/logo.png" alt="Sports Zone Logo">
-            <span class="sz-brand-text">
+            <img src="assets/images/logo.svg" alt="SPORTS ZONE" class="sz-brand-icon" width="42" height="42">
+            <span class="sz-brand-wordmark">
               <span class="sz-brand-name">SPORTS <span>ZONE</span></span>
-              <span class="sz-brand-tagline">Your Game. Your Gear. Your Victory.</span>
+              <span class="sz-brand-tag">Play Hard. Train Smart. Live Strong.</span>
             </span>
           </a>
-          <p class="small mb-3">
-            Your premier destination for match-ready sports equipment, fitness gear, and performance footwear built for champions at every level.
-          </p>
+          <p class="small text-white-50 mb-3">A modern athletic retail storefront built for players, runners, and home-gym builders. Frontend demo catalog showcasing seamless shopping interactions with HTML5, Bootstrap 5.3, and LocalStorage.</p>
           <div class="d-flex gap-2">
-            <a href="contact.html" class="sz-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="contact.html" class="sz-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="contact.html" class="sz-social-btn" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="contact.html" class="sz-social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="sz-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="sz-social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="sz-social-link" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="sz-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
           </div>
         </div>
-
-        <div class="col-lg-2 col-md-6">
-          <h5>Quick Links</h5>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Shop</h5>
           <ul class="sz-footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="shop.html">Shop</a></li>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="categories.html">Sports Categories</a></li>
+            <li><a href="shop.html?category=cricket">Cricket Gear</a></li>
+            <li><a href="shop.html?category=football">Football</a></li>
+            <li><a href="shop.html?category=running-shoes">Running Shoes</a></li>
+            <li><a href="shop.html?category=gym-equipment">Gym Equipment</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Customer</h5>
+          <ul class="sz-footer-links">
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="checkout.html">Checkout (Demo)</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="policies.html">Policies &amp; Terms</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Company</h5>
+          <ul class="sz-footer-links">
             <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Sports Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="policies.html#shipping">Shipping Info</a></li>
+            <li><a href="policies.html#returns">Returns Policy</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
           </ul>
         </div>
-
-        <div class="col-lg-3 col-md-6">
-          <h5>Categories</h5>
-          <ul class="sz-footer-links">
-            <li><a href="shop.html?category=Football">Football</a></li>
-            <li><a href="shop.html?category=Cricket">Cricket</a></li>
-            <li><a href="shop.html?category=Basketball">Basketball</a></li>
-            <li><a href="shop.html?category=Badminton">Badminton</a></li>
-            <li><a href="shop.html?category=Gym%20%26%20Fitness">Gym &amp; Fitness</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-3 col-md-6">
-          <h5>Customer Support</h5>
-          <ul class="sz-footer-links">
-            <li><a href="#faq" data-policy="faq">FAQs</a></li>
-            <li><a href="#shipping" data-policy="shipping">Shipping Policy</a></li>
-            <li><a href="#returns" data-policy="returns">Return Policy</a></li>
-            <li><a href="#privacy" data-policy="privacy">Privacy Policy</a></li>
+        <div class="col-6 col-lg-2">
+          <h5>Store Info</h5>
+          <ul class="sz-footer-links small">
+            <li><i class="fa-solid fa-location-dot text-lime me-2"></i>42 Stadium Ring Rd, Bengaluru 560038</li>
+            <li><i class="fa-solid fa-phone text-lime me-2"></i>+91 80 4000 2026</li>
+            <li><i class="fa-solid fa-envelope text-lime me-2"></i>hello@sportszone-demo.example</li>
+            <li><i class="fa-solid fa-clock text-lime me-2"></i>Mon–Sun: 9 AM – 9 PM</li>
           </ul>
         </div>
       </div>
-
-      <div class="sz-footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
-        <span>© 2026 Sports Zone. All Rights Reserved.</span>
-        <span class="text-white-50">Crafted for Athletes &amp; Champions</span>
+      <div class="sz-footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span>&copy; 2026 SPORTS ZONE. Static frontend demonstration — no real transactions processed.</span>
+        <span>Built with HTML5, CSS3, Bootstrap 5.3 &amp; JavaScript</span>
       </div>
     </div>
   </footer>
 
+  <button type="button" id="szBackTop" class="sz-back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/products.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/script.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

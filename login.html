@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login &amp; Register (Demo) | SPORTS ZONE</title>
+  <meta name="description" content="Sample frontend login and registration interface for SPORTS ZONE. No plaintext passwords are stored in LocalStorage; production auth requires a secure backend.">
+  <link rel="canonical" href="https://www.sportszone-demo.example/login.html">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+</head>
+<body>
+  <header class="sz-header">
+    <div class="sz-announcement">
+      <div class="container sz-ann-inner">
+        <span><i class="fa-solid fa-shield-halved me-1"></i> DEMO AUTH INTERFACE — Real account security requires a secure backend</span>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-dark sz-navbar" aria-label="Main navigation">
+      <div class="container">
+        <a class="sz-brand" href="index.html">
+          <img src="assets/images/logo.svg" alt="SPORTS ZONE logo" class="sz-brand-icon" width="42" height="42">
+          <span class="sz-brand-wordmark"><span class="sz-brand-name">SPORTS <span>ZONE</span></span><span class="sz-brand-tag">Play Hard. Train Smart.</span></span>
+        </a>
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <a href="wishlist.html" class="sz-icon-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="sz-badge-count" data-wishlist-count>0</span></a>
+          <a href="cart.html" class="sz-icon-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="sz-badge-count" data-cart-count>0</span></a>
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        </div>
+        <div class="collapse navbar-collapse" id="mainNavCollapse">
+          <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <form class="sz-nav-search me-lg-3" role="search"><input type="search" placeholder="Search bats, shoes, gym..." aria-label="Search products"><button type="submit" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button></form>
+          <div class="sz-nav-icons">
+            <a href="login.html" class="sz-icon-btn" id="demoUserNavLabel" aria-label="Login"><i class="fa-regular fa-user"></i></a>
+            <a href="wishlist.html" class="sz-icon-btn d-none d-lg-inline-flex" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="sz-badge-count" data-wishlist-count>0</span></a>
+            <a href="cart.html" class="sz-icon-btn d-none d-lg-inline-flex" aria-label="Shopping cart"><i class="fa-solid fa-bag-shopping"></i><span class="sz-badge-count" data-cart-count>0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="sz-section bg-light-grey">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="card border-0 shadow-md rounded-4 overflow-hidden">
+            <div class="row g-0">
+              <!-- Visual Side -->
+              <div class="col-md-5 bg-midnight text-white p-4 p-lg-5 d-flex flex-column justify-content-between">
+                <div>
+                  <span class="sz-kicker sz-kicker-dark"><i class="fa-solid fa-bolt"></i> Athlete Portal</span>
+                  <h1 class="display-5 text-uppercase mb-3">Welcome To The <span class="text-lime">Zone</span></h1>
+                  <p class="small text-white-50 mb-4">Preview our login and account registration interface with real-time client-side validation and friendly feedback states.</p>
+                </div>
+                <div class="p-3 rounded-3 border border-secondary bg-black bg-opacity-25 small">
+                  <strong class="text-lime d-block mb-1"><i class="fa-solid fa-lock me-1"></i> Privacy &amp; Security Notice</strong>
+                  <span class="text-white-50">No passwords or sensitive personal information are stored in LocalStorage. Real user authentication requires a secure HTTPS backend with hashed credentials and server sessions.</span>
+                </div>
+              </div>
+
+              <!-- Forms Side -->
+              <div class="col-md-7 p-4 p-lg-5 bg-white">
+                <div id="demoSignedInBox" class="d-none text-center py-4">
+                  <div class="sz-confirm-icon"><i class="fa-regular fa-user"></i></div>
+                  <h2 class="h3 text-uppercase mb-1">Demo Session Active</h2>
+                  <p class="text-muted mb-1">Signed in as <strong id="demoSessionName" class="text-midnight"></strong></p>
+                  <p class="small text-muted mb-4" id="demoSessionMasked"></p>
+                  <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <a href="shop.html" class="btn-sz-lime">Browse Gear</a>
+                    <a href="wishlist.html" class="btn-sz-outline-dark">View Wishlist</a>
+                    <button type="button" class="btn-sz-orange" id="demoLogoutBtn">Sign Out (Demo)</button>
+                  </div>
+                </div>
+
+                <div id="authFormsWrapper">
+                  <ul class="nav nav-tabs sz-nav-tabs mb-4" role="tablist">
+                    <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#paneLogin" type="button">Login</button></li>
+                    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#paneRegister" type="button">Create Account</button></li>
+                  </ul>
+
+                  <div id="authFeedback" class="d-none alert small mb-3" role="alert"></div>
+
+                  <div class="tab-content">
+                    <!-- Login Form -->
+                    <div class="tab-pane fade show active" id="paneLogin">
+                      <form id="demoLoginForm" novalidate>
+                        <div class="mb-3">
+                          <label for="loginEmail" class="form-label small fw-bold">Email Address</label>
+                          <input type="email" class="form-control" id="loginEmail" placeholder="athlete@example.com" required>
+                          <div class="invalid-feedback">Enter a valid email address.</div>
+                        </div>
+                        <div class="mb-3">
+                          <label for="loginPassword" class="form-label small fw-bold">Password (demo validation only)</label>
+                          <input type="password" class="form-control" id="loginPassword" minlength="6" placeholder="Minimum 6 characters" required>
+                          <div class="invalid-feedback">Password must be at least 6 characters.</div>
+                        </div>
+                        <button type="submit" class="btn-sz-lime w-100 mb-3">Sign In (Demo)</button>
+                        <p class="small text-muted text-center mb-0">Try any valid email &amp; 6+ char password to preview the authenticated UI. Your password is discarded immediately and never saved.</p>
+                      </form>
+                    </div>
+
+                    <!-- Register Form -->
+                    <div class="tab-pane fade" id="paneRegister">
+                      <form id="demoRegisterForm" novalidate>
+                        <div class="mb-3">
+                          <label for="regName" class="form-label small fw-bold">Full Name</label>
+                          <input type="text" class="form-control" id="regName" placeholder="e.g. Meera Iyer" required>
+                          <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+                        <div class="mb-3">
+                          <label for="regEmail" class="form-label small fw-bold">Email Address</label>
+                          <input type="email" class="form-control" id="regEmail" placeholder="athlete@example.com" required>
+                          <div class="invalid-feedback">Enter a valid email address.</div>
+                        </div>
+                        <div class="row g-2 mb-3">
+                          <div class="col-sm-6">
+                            <label for="regPassword" class="form-label small fw-bold">Password</label>
+                            <input type="password" class="form-control" id="regPassword" minlength="8" placeholder="8+ characters" required>
+                            <div class="invalid-feedback">Minimum 8 characters.</div>
+                          </div>
+                          <div class="col-sm-6">
+                            <label for="regConfirm" class="form-label small fw-bold">Confirm Password</label>
+                            <input type="password" class="form-control" id="regConfirm" minlength="8" placeholder="Repeat password" required>
+                            <div class="invalid-feedback">Passwords must match.</div>
+                          </div>
+                        </div>
+                        <div class="form-check mb-3">
+                          <input class="form-check-input" type="checkbox" id="regDemoConsent" required>
+                          <label class="form-check-label small text-muted" for="regDemoConsent">
+                            I understand this is a frontend-only demo and real authentication requires a secure backend.
+                          </label>
+                          <div class="invalid-feedback">Please confirm to continue.</div>
+                        </div>
+                        <button type="submit" class="btn-sz-dark w-100">Create Demo Account</button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sz-footer">
+    <div class="container">
+      <div class="sz-footer-bottom mt-0 border-top-0 d-flex flex-wrap justify-content-between gap-2">
+        <span>&copy; 2026 SPORTS ZONE. No passwords are stored locally.</span>
+        <a href="policies.html#privacy" class="text-white-50">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+  <button type="button" id="szBackTop" class="sz-back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      const KEY = window.SZUI.DEMO_USER_KEY;
+      const box = document.getElementById('demoSignedInBox');
+      const wrap = document.getElementById('authFormsWrapper');
+      const feedback = document.getElementById('authFeedback');
+
+      function maskEmail(email) {
+        const parts = email.split('@');
+        if (parts.length !== 2) return '***';
+        return parts[0].slice(0, 2) + '***@' + parts[1];
+      }
+
+      function showMessage(msg, type) {
+        feedback.className = `alert alert-${type} small mb-3`;
+        feedback.textContent = msg;
+      }
+
+      function syncView() {
+        let user = null;
+        try { user = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { user = null; }
+        if (user && user.name) {
+          document.getElementById('demoSessionName').textContent = user.name;
+          document.getElementById('demoSessionMasked').textContent = `Demo account (${user.maskedEmail}) — No password stored`;
+          box.classList.remove('d-none');
+          wrap.classList.add('d-none');
+        } else {
+          box.classList.add('d-none');
+          wrap.classList.remove('d-none');
+        }
+      }
+
+      document.getElementById('demoLoginForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const email = document.getElementById('loginEmail').value.trim();
+        const ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        document.getElementById('loginEmail').setCustomValidity(ok ? '' : 'Invalid email');
+        this.classList.add('was-validated');
+        if (!this.checkValidity()) {
+          showMessage('Please enter a valid email and at least 6 characters for the demo password field.', 'warning');
+          return;
+        }
+        // Only non-sensitive display name & masked email are stored; password is NEVER saved.
+        localStorage.setItem(KEY, JSON.stringify({
+          name: email.split('@')[0].replace(/[._-]/g, ' '),
+          maskedEmail: maskEmail(email),
+          isDemoSession: true
+        }));
+        document.getElementById('loginPassword').value = '';
+        SZUI.toast('Demo login successful! Password was not stored.');
+        syncView();
+      });
+
+      document.getElementById('demoRegisterForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('regName').value.trim();
+        const email = document.getElementById('regEmail').value.trim();
+        const pw = document.getElementById('regPassword').value;
+        const cf = document.getElementById('regConfirm').value;
+        document.getElementById('regConfirm').setCustomValidity(pw === cf ? '' : 'Mismatch');
+        this.classList.add('was-validated');
+        if (!this.checkValidity()) {
+          showMessage('Please fix the highlighted registration fields.', 'warning');
+          return;
+        }
+        localStorage.setItem(KEY, JSON.stringify({
+          name,
+          maskedEmail: maskEmail(email),
+          isDemoSession: true
+        }));
+        document.getElementById('regPassword').value = '';
+        document.getElementById('regConfirm').value = '';
+        SZUI.toast('Demo account created! No sensitive data was saved.');
+        syncView();
+      });
+
+      document.getElementById('demoLogoutBtn').addEventListener('click', function () {
+        localStorage.removeItem(KEY);
+        feedback.classList.add('d-none');
+        SZUI.toast('Signed out of demo session.', 'orange');
+        syncView();
+      });
+
+      syncView();
+    })();
+  </script>
+</body>
+</html>
